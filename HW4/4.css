@@ -1,0 +1,15 @@
+.mh1{
+    color: blue;
+    font-size: 30px;
+}
+.mp1{
+    color: gray;
+    font-size: 18px;
+}
+.mbu{
+    background-color: green;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
