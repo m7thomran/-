@@ -1,0 +1,15 @@
+ul li {
+    color: black;
+}
+
+ul li:first-child {
+    font-weight: bold;
+}
+
+ul li:hover {
+    color: blue;
+}
+
+.box::before {
+    content: "⭐";
+}
