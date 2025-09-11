@@ -1,0 +1,20 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #111;
+}
+
+.circle {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: conic-gradient(
+    red 0deg 90deg,
+    blue 90deg 180deg,
+    green 180deg 270deg,
+    yellow 270deg 315deg,
+    orange 315deg 360deg
+  );
+}
